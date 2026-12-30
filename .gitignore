@@ -1,0 +1,17 @@
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local previews, tests, exports, and dependencies
+.qa/
+.local-browsers/
+node_modules/
+*.log
+*.zip
+*.bundle
+.env
+.env.*
